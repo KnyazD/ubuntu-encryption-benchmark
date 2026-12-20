@@ -1,0 +1,11 @@
+GPG sender NO_SECKEY, receiver OK
+FSCRYPT lock/unlock OK
+CLEANUP OK
+No workspace or active mount left
+original: 36 SEQ + 18 FILE, 3 warm-ups excluded, 27 medians
+original/graphs: 4 PNG
+trial: 36 SEQ + 18 FILE, 3 warm-ups excluded, 27 medians
+trial/graphs: 4 PNG
+Duplicate rejected
+Missing sample rejected
+ALL CHECKS PASSED

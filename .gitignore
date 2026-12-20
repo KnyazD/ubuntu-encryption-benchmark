@@ -1,0 +1,31 @@
+# Вывод собственных прогонов и локальные служебные файлы
+/runs/
+/local/
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
+.env
+.env.*
+# Пакеты, образы, ключи и данные приложений
+*.deb
+*.sig
+*.key
+*.pem
+*.asc
+*.p12
+*.gpg
+*.kbx
+*.img
+*.hc
+*.vdi
+*.vmdk
+*.vbox*
+*.iso
+*.log
+!results/benchmark.log
+!results/verification/benchmark.log
